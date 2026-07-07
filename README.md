@@ -371,6 +371,7 @@ This repository provides some useful resources and informations about **autonomo
 🍥 Odometry Fusion
 * EKF | "robot_pose_ekf": http://wiki.ros.org/robot_pose_ekf
 * EKF & UKF | "robot_localization": http://docs.ros.org/melodic/api/robot_localization/html/index.html
+* GPS+IMU+Wheel UKF | "FusionCore": https://github.com/manankharwar/fusioncore
   > Moore, Thomas, and Daniel Stouch. "A generalized extended kalman filter implementation for the robot operating system." Intelligent autonomous systems 13. Springer, Cham, 2016. 335-348.
 
 # 6_SLAM
